@@ -12,7 +12,7 @@ public class BloodRequest {
     //Blood Status
     private String status; // "Pending", "Approved", "Dispatched", "Delivered"
     private LocalDateTime requestTime;
-
+//Blood Request Class
     public BloodRequest(String requestId, String hospitalName, String bloodType, int unitsRequired, String urgency) {
         this.requestId = requestId;
         this.hospitalName = hospitalName;
