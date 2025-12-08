@@ -36,7 +36,7 @@ public class VolunteerPanel extends JPanel {
         header.add(title, BorderLayout.WEST);
         header.add(assignBtn, BorderLayout.EAST);
 
-        // Visual Dashboard
+        //Volunteer  Visual Dashboard Created 
         dashboardPanel = new JPanel(new GridLayout(1, 2, 15, 0));
         dashboardPanel.setOpaque(false);
         
