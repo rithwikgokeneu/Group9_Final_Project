@@ -43,7 +43,7 @@ public class HospitalDashboard extends JPanel {
         newRequestBtn.addActionListener(e -> showRequestDialog());
         headerPanel.add(newRequestBtn);
         
-        // Visual Dashboard
+        // Hospital Visual Dashboard created
         dashboardPanel = new JPanel(new GridLayout(1, 2, 15, 0));
         dashboardPanel.setOpaque(false);
         updateCharts();
