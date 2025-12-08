@@ -180,7 +180,7 @@ public class SystemAdminPanel extends JPanel {
     private void updateCharts() {
         chartPanel.removeAll();
         
-        // Chart 1: Inventory by Blood Type
+        // Chart 1: Fake Inventory by Blood Type chart
         Map<String, Integer> invStats = new HashMap<>();
         DataStore.getInstance().getInventory().forEach(u -> 
             invStats.put(u.getBloodType(), invStats.getOrDefault(u.getBloodType(), 0) + 1)
