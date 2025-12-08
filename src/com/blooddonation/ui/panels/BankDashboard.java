@@ -64,7 +64,7 @@ public class BankDashboard extends JPanel {
         topSection.add(chartContainer);
         topSection.add(actionsPanel);
         
-        // Inventory Table
+        // Inventory Table updation
         String[] columns = {"Unit ID", "Blood Type", "Donation Date", "Expiry Date", "Status"};
         tableModel = new DefaultTableModel(columns, 0);
         refreshTable();
