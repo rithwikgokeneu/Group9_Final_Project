@@ -1,5 +1,5 @@
 package com.blooddonation.ui.panels;
-
+//Inventory Manager Panel
 import com.blooddonation.model.BloodRequest;
 import com.blooddonation.model.User;
 import com.blooddonation.service.DataStore;
