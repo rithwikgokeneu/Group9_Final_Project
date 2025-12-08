@@ -1,5 +1,4 @@
 package com.blooddonation.ui.panels;
-//Admin Panel Created
 
 import com.blooddonation.model.User;
 import com.blooddonation.service.DataStore;
@@ -89,6 +88,8 @@ public class AdminPanel extends JPanel {
         dashboardPanel.repaint();
     }
 
+    //Admin Create User Dialog
+
     private void showCreateUserDialog() {
         JDialog dialog = new JDialog((Frame) SwingUtilities.getWindowAncestor(this), "Create New User", true);
         dialog.setSize(400, 350);
@@ -123,3 +124,4 @@ public class AdminPanel extends JPanel {
         dialog.setVisible(true);
     }
 }
+//AdminPanel

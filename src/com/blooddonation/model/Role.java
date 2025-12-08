@@ -1,7 +1,9 @@
 package com.blooddonation.model;
-
+//Role Created
 public enum Role {
+    //Donor Created
     DONOR("Donor"),
+    //Hospital Coordinator
     HOSPITAL_COORDINATOR("Hospital Coordinator"),
     BLOOD_BANK_STAFF("Blood Bank Staff"),
     VOLUNTEER_ORGANIZER("Volunteer Organizer"),

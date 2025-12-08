@@ -10,6 +10,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+//Hospital Dashboard Created
 
 public class HospitalDashboard extends JPanel {
     
@@ -32,7 +33,7 @@ public class HospitalDashboard extends JPanel {
         title.setForeground(new Color(0, 100, 200));
         header.add(title, BorderLayout.WEST);
 
-        // Header Actions
+        // Header Actions button created
         JPanel headerPanel = new JPanel(new FlowLayout(FlowLayout.RIGHT));
         headerPanel.setOpaque(false);
         JButton newRequestBtn = new JButton("➕ New Request");
@@ -42,7 +43,7 @@ public class HospitalDashboard extends JPanel {
         newRequestBtn.addActionListener(e -> showRequestDialog());
         headerPanel.add(newRequestBtn);
         
-        // Visual Dashboard
+        // Hospital Visual Dashboard created
         dashboardPanel = new JPanel(new GridLayout(1, 2, 15, 0));
         dashboardPanel.setOpaque(false);
         updateCharts();
