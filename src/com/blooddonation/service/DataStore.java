@@ -6,10 +6,13 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
+
 /**
  * Singleton class to simulate a database in memory.
  * Uses Java Faker for realistic test data generation.
  * Provides a lightweight listener mechanism for cross-role synchronization.
+ * 
+ * 
  */
 public class DataStore {
     private static DataStore instance;
@@ -49,7 +52,7 @@ public class DataStore {
         users.add(new User("3", "bank", "password", "Mike Bank", Role.BLOOD_BANK_STAFF, "mike@bloodbank.com"));
         users.add(new User("4", "admin", "password", "Organization Admin", Role.ADMIN, "admin@system.com"));
         
-        // New Roles
+        // New Roles added
         users.add(new User("5", "volunteer", "password", "Valerie Volunteer", Role.VOLUNTEER_ORGANIZER, "val@vol.com"));
         users.add(new User("6", "transport", "password", "Tom Trucker", Role.TRANSPORT_STAFF, "tom@transport.com"));
         users.add(new User("7", "inventory", "password", "Ivan Inventory", Role.INVENTORY_MANAGER, "ivan@inv.com"));
