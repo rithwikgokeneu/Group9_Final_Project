@@ -1,5 +1,4 @@
 package com.blooddonation.ui.panels;
-//AdminPanel
 
 import com.blooddonation.model.User;
 import com.blooddonation.service.DataStore;
@@ -33,12 +32,12 @@ public class AdminPanel extends JPanel {
         header.add(title, BorderLayout.WEST);
         header.add(createBtn, BorderLayout.EAST);
         
-        // Visual Dashboard
+        // Visual Dashboard  Created 
         dashboardPanel = new JPanel(new GridLayout(1, 2, 15, 0));
         dashboardPanel.setOpaque(false);
         dashboardPanel.setPreferredSize(new Dimension(0, 200));
         
-        // Dummy Data for visuals since User objects are simple
+        // Dummy Data for visuals since User objects are simple Created
         Map<String, Integer> userRoles = new HashMap<>();
         userRoles.put("Donors", 150);
         userRoles.put("Staff", 45);
@@ -48,7 +47,7 @@ public class AdminPanel extends JPanel {
         dashboardPanel.add(new SimpleBarChart("User Distribution", userRoles));
         updateCharts();
 
-        // User Management Table
+        // User Management Table Created
         String[] cols = {"User ID", "Full Name", "Role", "Email", "Status"};
         Object[][] data = {
             {"U-001", "John Doe", "Donor", "john@example.com", "Active"},
