@@ -10,6 +10,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+//Hospital Dashboard Created
 
 public class HospitalDashboard extends JPanel {
     
