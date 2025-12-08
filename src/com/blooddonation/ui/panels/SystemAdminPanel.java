@@ -140,7 +140,7 @@ public class SystemAdminPanel extends JPanel {
         
         return p;
     }
-    
+    //Generating Faker Data
     private void runSimulation() {
         logArea.append("\n\n" + "=".repeat(80));
         logArea.append("\n🚀 STARTING JAVA FAKER SIMULATION...\n");
