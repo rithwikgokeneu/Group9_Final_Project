@@ -10,6 +10,8 @@ public class BloodUnit {
     private LocalDate expiryDate;
     private String status; // "Available", "Reserved", "Expired", "Testing"
     private String location; // Blood Bank Name
+    
+    //Blood Unit class created
 
     public BloodUnit(String unitId, String bloodType, LocalDate donationDate, String location) {
         this.unitId = unitId;
