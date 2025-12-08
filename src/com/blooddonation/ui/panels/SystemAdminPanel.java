@@ -187,7 +187,7 @@ public class SystemAdminPanel extends JPanel {
         );
         chartPanel.add(new SimpleBarChart("📊 Total Inventory by Blood Type", invStats));
         
-        // Chart 2: Requests by Urgency
+        // Chart 2:Fake  Requests by Urgency
         Map<String, Integer> reqStats = new HashMap<>();
         DataStore.getInstance().getRequests().forEach(r -> 
             reqStats.put(r.getUrgency(), reqStats.getOrDefault(r.getUrgency(), 0) + 1)
