@@ -11,7 +11,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
-
+//Bank Dashboard Created
 public class BankDashboard extends JPanel {
     
     private JTable inventoryTable;
@@ -36,7 +36,7 @@ public class BankDashboard extends JPanel {
         chartContainer.setOpaque(false);
         updateCharts(); // Initial Chart Render
         
-        // Quick Actions
+        // Bank Dashboard Quick Actions Created
         JPanel actionsPanel = new JPanel(new GridLayout(3, 1, 0, 10));
         actionsPanel.setOpaque(false);
         actionsPanel.setBorder(BorderFactory.createTitledBorder("Quick Actions"));
@@ -64,7 +64,7 @@ public class BankDashboard extends JPanel {
         topSection.add(chartContainer);
         topSection.add(actionsPanel);
         
-        // Inventory Table
+        // Inventory Table updation
         String[] columns = {"Unit ID", "Blood Type", "Donation Date", "Expiry Date", "Status"};
         tableModel = new DefaultTableModel(columns, 0);
         refreshTable();
@@ -76,7 +76,7 @@ public class BankDashboard extends JPanel {
         scrollPane.setBorder(BorderFactory.createTitledBorder("Current Inventory"));
 
         
-        // show requests
+        // Show Hospital requests made bt them
                 // Table for Hospital Request
         String[] columns1 = {"Request ID", "Blood Type", "Units", "Urgency", "Status"};
         requestModel = new DefaultTableModel(columns1, 0);
@@ -101,6 +101,7 @@ public class BankDashboard extends JPanel {
             SwingUtilities.invokeLater(this::refreshTable);
         });
     }
+    //Show Update Status Dialog
     
         private void showUpdateStatusDialog() {
         String tripId = JOptionPane.showInputDialog(this, "Enter Request ID to update:");
@@ -139,7 +140,7 @@ public class BankDashboard extends JPanel {
                 .filter(r -> tripId.equalsIgnoreCase(r.getRequestId()))
                 .forEach(r -> r.setStatus(status));
 
-        // Print results
+        // Print results from the file 
         //DataStore.getInstance().getRequests().forEach(System.out::println);
     }
     
@@ -177,7 +178,7 @@ public class BankDashboard extends JPanel {
                 unit.getStatus()
             });
         }
-        updateCharts(); // Update charts whenever table refreshes
+        updateCharts(); // Update charts whenever the table refreshes
     }
 
     private void showAddBatchDialog() {

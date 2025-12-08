@@ -86,7 +86,7 @@ public class TransportPanel extends JPanel {
 //        scroll.setBorder(BorderFactory.createTitledBorder("📋 Active Deliveries"));
         
         
-         // Table for Hospital Request
+         // Table for Hospital Request in Transport
         String[] columns = {"Request ID", "Blood Type", "Units", "Urgency", "Status"};
         requestModel = new DefaultTableModel(columns, 0);
         requestTable = new JTable(requestModel);
@@ -129,7 +129,7 @@ public class TransportPanel extends JPanel {
 //            }
 //        }
 //    }
-    
+    //Show the Status Dialog
         private void showUpdateStatusDialog() {
         String tripId = JOptionPane.showInputDialog(this, "Enter Request ID to update:");
         if (tripId != null && !tripId.isEmpty()) {
