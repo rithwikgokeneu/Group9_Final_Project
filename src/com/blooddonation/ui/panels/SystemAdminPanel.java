@@ -29,7 +29,7 @@ public class SystemAdminPanel extends JPanel {
         JPanel actions = new JPanel(new FlowLayout(FlowLayout.RIGHT, 10, 0));
         actions.setOpaque(false);
         
-        // Main Simulation Button with CLEAR colors
+        // Main Simulation Button with CLEAR colorss
         JButton simBtn = new JButton("🚀 RUN JAVA FAKER SIMULATION");
         simBtn.setBackground(new Color(220, 20, 60));
         simBtn.setForeground(Color.WHITE);
