@@ -178,7 +178,7 @@ public class BankDashboard extends JPanel {
                 unit.getStatus()
             });
         }
-        updateCharts(); // Update charts whenever table refreshes
+        updateCharts(); // Update charts whenever the table refreshes
     }
 
     private void showAddBatchDialog() {
