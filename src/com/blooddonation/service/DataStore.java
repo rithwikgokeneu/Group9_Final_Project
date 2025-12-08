@@ -6,10 +6,13 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
+
 /**
  * Singleton class to simulate a database in memory.
  * Uses Java Faker for realistic test data generation.
  * Provides a lightweight listener mechanism for cross-role synchronization.
+ * 
+ * 
  */
 public class DataStore {
     private static DataStore instance;
@@ -49,7 +52,7 @@ public class DataStore {
         users.add(new User("3", "bank", "password", "Mike Bank", Role.BLOOD_BANK_STAFF, "mike@bloodbank.com"));
         users.add(new User("4", "admin", "password", "Organization Admin", Role.ADMIN, "admin@system.com"));
         
-        // New Roles
+        // New Roles added
         users.add(new User("5", "volunteer", "password", "Valerie Volunteer", Role.VOLUNTEER_ORGANIZER, "val@vol.com"));
         users.add(new User("6", "transport", "password", "Tom Trucker", Role.TRANSPORT_STAFF, "tom@transport.com"));
         users.add(new User("7", "inventory", "password", "Ivan Inventory", Role.INVENTORY_MANAGER, "ivan@inv.com"));
@@ -60,12 +63,12 @@ public class DataStore {
         users.add(new User("12", "incentive", "password", "Ian Incentives", Role.DONOR_INCENTIVES_COORDINATOR, "ian@rewards.com"));
         users.add(new User("13", "patient", "password", "Pat Patient", Role.PATIENT_COORDINATOR, "pat@hosp.com"));
         
-        // Initial Inventory
+        // Initial Inventory Added
         inventory.add(new BloodUnit("U-101", "A+", LocalDate.now().minusDays(5), "Central Bank"));
         inventory.add(new BloodUnit("U-102", "O-", LocalDate.now().minusDays(10), "Central Bank"));
         inventory.add(new BloodUnit("U-103", "B+", LocalDate.now().minusDays(2), "City Branch"));
         
-        // Initial Requests
+        // Initial Requests Added
         requests.add(new BloodRequest("REQ-001", "General Hospital", "O-", 2, "Critical"));
         requests.add(new BloodRequest("REQ-002", "St. Mary's", "A+", 5, "Medium"));
         
