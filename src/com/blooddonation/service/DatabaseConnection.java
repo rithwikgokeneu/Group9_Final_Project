@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DatabaseConnection {
-    // For SQLite
+    // For SQLite Coonection
     private static final String URL = "jdbc:sqlite:/Users/pramodraineni/Downloads/jdbc:sqlite:blood_donation.db";
     
     // For MySQL (Uncomment and use if using MySQL/XAMPP)
