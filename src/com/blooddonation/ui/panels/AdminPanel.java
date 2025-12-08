@@ -33,7 +33,7 @@ public class AdminPanel extends JPanel {
         header.add(title, BorderLayout.WEST);
         header.add(createBtn, BorderLayout.EAST);
         
-        // Visual Dashboard Created
+        // Visual Dashboard  Created 
         dashboardPanel = new JPanel(new GridLayout(1, 2, 15, 0));
         dashboardPanel.setOpaque(false);
         dashboardPanel.setPreferredSize(new Dimension(0, 200));
