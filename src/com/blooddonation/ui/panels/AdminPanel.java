@@ -48,7 +48,7 @@ public class AdminPanel extends JPanel {
         dashboardPanel.add(new SimpleBarChart("User Distribution", userRoles));
         updateCharts();
 
-        // User Management Table
+        // User Management Table Created
         String[] cols = {"User ID", "Full Name", "Role", "Email", "Status"};
         Object[][] data = {
             {"U-001", "John Doe", "Donor", "john@example.com", "Active"},
