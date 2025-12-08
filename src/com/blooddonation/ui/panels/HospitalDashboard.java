@@ -33,7 +33,7 @@ public class HospitalDashboard extends JPanel {
         title.setForeground(new Color(0, 100, 200));
         header.add(title, BorderLayout.WEST);
 
-        // Header Actions
+        // Header Actions button created
         JPanel headerPanel = new JPanel(new FlowLayout(FlowLayout.RIGHT));
         headerPanel.setOpaque(false);
         JButton newRequestBtn = new JButton("➕ New Request");
