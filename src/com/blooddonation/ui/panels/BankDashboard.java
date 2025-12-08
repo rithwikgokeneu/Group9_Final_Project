@@ -36,7 +36,7 @@ public class BankDashboard extends JPanel {
         chartContainer.setOpaque(false);
         updateCharts(); // Initial Chart Render
         
-        // Quick Actions
+        // Bank Dashboard Quick Actions Created
         JPanel actionsPanel = new JPanel(new GridLayout(3, 1, 0, 10));
         actionsPanel.setOpaque(false);
         actionsPanel.setBorder(BorderFactory.createTitledBorder("Quick Actions"));
