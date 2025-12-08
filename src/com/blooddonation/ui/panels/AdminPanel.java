@@ -33,12 +33,12 @@ public class AdminPanel extends JPanel {
         header.add(title, BorderLayout.WEST);
         header.add(createBtn, BorderLayout.EAST);
         
-        // Visual Dashboard
+        // Visual Dashboard Created
         dashboardPanel = new JPanel(new GridLayout(1, 2, 15, 0));
         dashboardPanel.setOpaque(false);
         dashboardPanel.setPreferredSize(new Dimension(0, 200));
         
-        // Dummy Data for visuals since User objects are simple
+        // Dummy Data for visuals since User objects are simple Created
         Map<String, Integer> userRoles = new HashMap<>();
         userRoles.put("Donors", 150);
         userRoles.put("Staff", 45);
