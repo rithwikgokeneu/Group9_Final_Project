@@ -1,5 +1,5 @@
 package com.blooddonation.ui.panels;
-
+//System Admin Panel Created
 import com.blooddonation.model.User;
 import com.blooddonation.service.DataStore;
 import com.blooddonation.ui.components.SimpleBarChart;
@@ -140,7 +140,7 @@ public class SystemAdminPanel extends JPanel {
         
         return p;
     }
-    
+    //Generating Faker Data
     private void runSimulation() {
         logArea.append("\n\n" + "=".repeat(80));
         logArea.append("\n🚀 STARTING JAVA FAKER SIMULATION...\n");
@@ -167,7 +167,7 @@ public class SystemAdminPanel extends JPanel {
             "🎉 Success!", 
             JOptionPane.INFORMATION_MESSAGE);
     }
-    
+    //Refreshing Logs
     private void refreshLogs() {
         StringBuilder sb = new StringBuilder();
         for (String log : DataStore.getInstance().getLogs()) {
@@ -180,14 +180,14 @@ public class SystemAdminPanel extends JPanel {
     private void updateCharts() {
         chartPanel.removeAll();
         
-        // Chart 1: Inventory by Blood Type
+        // Chart 1: Fake Inventory by Blood Type chart
         Map<String, Integer> invStats = new HashMap<>();
         DataStore.getInstance().getInventory().forEach(u -> 
             invStats.put(u.getBloodType(), invStats.getOrDefault(u.getBloodType(), 0) + 1)
         );
         chartPanel.add(new SimpleBarChart("📊 Total Inventory by Blood Type", invStats));
         
-        // Chart 2: Requests by Urgency
+        // Chart 2:Fake  Requests by Urgency
         Map<String, Integer> reqStats = new HashMap<>();
         DataStore.getInstance().getRequests().forEach(r -> 
             reqStats.put(r.getUrgency(), reqStats.getOrDefault(r.getUrgency(), 0) + 1)
