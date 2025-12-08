@@ -5,14 +5,14 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DatabaseConnection {
-    // For SQLite Coonection
+    // For SQLite
     private static final String URL = "jdbc:sqlite:/Users/pramodraineni/Downloads/jdbc:sqlite:blood_donation.db";
     
     // For MySQL (Uncomment and use if using MySQL/XAMPP)
     // private static final String URL = "jdbc:mysql://localhost:3306/lifeflow";
     // private static final String USER = "root";
     // private static final String PASSWORD = "";
-
+//Connection Request for Data Base
     public static Connection connect() {
         Connection conn = null;
         try {
