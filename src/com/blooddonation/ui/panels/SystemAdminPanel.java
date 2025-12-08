@@ -167,7 +167,7 @@ public class SystemAdminPanel extends JPanel {
             "🎉 Success!", 
             JOptionPane.INFORMATION_MESSAGE);
     }
-    
+    //Refreshing Logs
     private void refreshLogs() {
         StringBuilder sb = new StringBuilder();
         for (String log : DataStore.getInstance().getLogs()) {
