@@ -76,7 +76,7 @@ public class BankDashboard extends JPanel {
         scrollPane.setBorder(BorderFactory.createTitledBorder("Current Inventory"));
 
         
-        // show requests
+        // Show Hospital requests made bt them
                 // Table for Hospital Request
         String[] columns1 = {"Request ID", "Blood Type", "Units", "Urgency", "Status"};
         requestModel = new DefaultTableModel(columns1, 0);
