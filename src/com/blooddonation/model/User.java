@@ -1,3 +1,5 @@
+//user class created //
+
 package com.blooddonation.model;
 
 public class User {
