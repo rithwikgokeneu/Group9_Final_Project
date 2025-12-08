@@ -32,3 +32,6 @@ public class BloodRequest {
 
     public void setStatus(String status) { this.status = status; }
 }
+//blood request file
+
+
