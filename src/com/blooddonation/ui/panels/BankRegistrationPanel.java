@@ -1,5 +1,5 @@
 package com.blooddonation.ui.panels;
-
+//Bank Registration 
 import com.blooddonation.model.User;
 import com.blooddonation.ui.components.SimpleBarChart;
 import java.awt.*;
