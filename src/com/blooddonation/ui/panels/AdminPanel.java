@@ -1,4 +1,5 @@
 package com.blooddonation.ui.panels;
+//AdminPanel
 
 import com.blooddonation.model.User;
 import com.blooddonation.service.DataStore;
@@ -122,3 +123,4 @@ public class AdminPanel extends JPanel {
         dialog.setVisible(true);
     }
 }
+//AdminPanel
