@@ -63,7 +63,7 @@ public class DataStore {
         users.add(new User("12", "incentive", "password", "Ian Incentives", Role.DONOR_INCENTIVES_COORDINATOR, "ian@rewards.com"));
         users.add(new User("13", "patient", "password", "Pat Patient", Role.PATIENT_COORDINATOR, "pat@hosp.com"));
         
-        // Initial Inventory
+        // Initial Inventory Added
         inventory.add(new BloodUnit("U-101", "A+", LocalDate.now().minusDays(5), "Central Bank"));
         inventory.add(new BloodUnit("U-102", "O-", LocalDate.now().minusDays(10), "Central Bank"));
         inventory.add(new BloodUnit("U-103", "B+", LocalDate.now().minusDays(2), "City Branch"));
