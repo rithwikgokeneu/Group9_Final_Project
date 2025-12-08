@@ -8,6 +8,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+//Patient Coordinator Panel Created
 
 public class PatientCoordinatorPanel extends JPanel {
     
@@ -33,7 +34,7 @@ public class PatientCoordinatorPanel extends JPanel {
         matchBtn.addActionListener(e -> showMatchDialog());
         header.add(matchBtn, BorderLayout.EAST);
 
-        // Visual Dashboard
+        // Visual Dashboard creation
         dashboardPanel = new JPanel(new GridLayout(1, 2, 15, 0));
         dashboardPanel.setOpaque(false);
         
