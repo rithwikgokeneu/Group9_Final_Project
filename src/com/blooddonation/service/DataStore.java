@@ -68,7 +68,7 @@ public class DataStore {
         inventory.add(new BloodUnit("U-102", "O-", LocalDate.now().minusDays(10), "Central Bank"));
         inventory.add(new BloodUnit("U-103", "B+", LocalDate.now().minusDays(2), "City Branch"));
         
-        // Initial Requests
+        // Initial Requests Added
         requests.add(new BloodRequest("REQ-001", "General Hospital", "O-", 2, "Critical"));
         requests.add(new BloodRequest("REQ-002", "St. Mary's", "A+", 5, "Medium"));
         
