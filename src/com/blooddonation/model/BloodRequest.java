@@ -9,6 +9,7 @@ public class BloodRequest {
     private int unitsRequired;
     //Blood Urgency level
     private String urgency; // "Critical", "High", "Medium", "Low"
+    //Blood Status
     private String status; // "Pending", "Approved", "Dispatched", "Delivered"
     private LocalDateTime requestTime;
 
