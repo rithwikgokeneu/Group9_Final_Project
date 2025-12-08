@@ -140,7 +140,7 @@ public class BankDashboard extends JPanel {
                 .filter(r -> tripId.equalsIgnoreCase(r.getRequestId()))
                 .forEach(r -> r.setStatus(status));
 
-        // Print results
+        // Print results from the file 
         //DataStore.getInstance().getRequests().forEach(System.out::println);
     }
     
