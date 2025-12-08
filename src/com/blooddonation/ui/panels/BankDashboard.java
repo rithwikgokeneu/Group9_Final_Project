@@ -11,7 +11,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
-
+//Bank Dashboard Created
 public class BankDashboard extends JPanel {
     
     private JTable inventoryTable;
