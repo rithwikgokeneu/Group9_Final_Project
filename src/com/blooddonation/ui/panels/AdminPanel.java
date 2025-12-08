@@ -89,6 +89,8 @@ public class AdminPanel extends JPanel {
         dashboardPanel.repaint();
     }
 
+    //Admin Create User Dialog
+
     private void showCreateUserDialog() {
         JDialog dialog = new JDialog((Frame) SwingUtilities.getWindowAncestor(this), "Create New User", true);
         dialog.setSize(400, 350);
